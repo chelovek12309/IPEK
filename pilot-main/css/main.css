@@ -1,0 +1,22 @@
+/* FONTS */
+@import "./../fonts/Manrope.css";
+
+/* BASE */
+@import "./base/reset.css";
+@import "./base/base.css";
+
+/* BLOCKS */
+@import "./blocks/header.css";
+@import "./blocks/section-education.css";
+@import "./blocks/specalties.css";
+@import "./blocks/footer.css";
+@import "./blocks/section-contacts.css";
+@import "./blocks/schedule.css";
+@import "./blocks/section-events.css";
+@import "./blocks/camp.css";
+@import "./blocks/postupi.css";
+@import "./blocks/pk-info.css";
+@import "./blocks/pk-quests.css";
+
+/* Bootstrap */
+@import "./bootstrap.min.css";

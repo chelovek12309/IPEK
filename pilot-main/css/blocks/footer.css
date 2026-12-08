@@ -1,0 +1,42 @@
+/* ── ПОДВАЛ ── */
+
+/* Прижатый к низу экрана футер, даже если контента мало.
+   Работает без изменения разметки страниц: sticky-элемент не может
+   выйти за пределы body, поэтому при top: 100vh он встаёт в самый низ. */
+body {
+    min-height: 100vh;
+}
+
+site-footer {
+    display: block;
+    position: sticky;
+    top: 100vh;
+}
+
+site-footer footer {
+    font-family: 'Manrope-Regular', sans-serif;
+}
+
+site-footer h1,
+site-footer h2 {
+    font-family: 'Manrope-Bold', sans-serif;
+}
+
+site-footer a {
+    display: inline-block;
+    transition: color 0.2s ease-in, opacity 0.2s ease-in, transform 0.2s ease-in;
+}
+
+site-footer .footer-links a {
+    color: #a7a7a7 !important;
+}
+
+site-footer .footer-links a:hover {
+    color: #fff !important;
+    transform: translateY(-2px);
+}
+
+site-footer .footer-vk:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}

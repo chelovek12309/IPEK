@@ -1,0 +1,50 @@
+/* фон можно оставить или заменить bg-light */
+.section-education {
+    background-color: #fbfbfb;
+}
+
+/* текст внутри header */
+.education-text {
+    font-family: 'Manrope-Medium';
+    font-size: clamp(0.813rem, 0.744rem + 0.34vw, 1rem);
+    color: var(--description);
+}
+
+/* картинка */
+.education-img {
+    border-radius: 20px;
+}
+
+/* блоки */
+.education-advantages-content-block {
+    border-bottom: 2px solid #7d7d7d;
+    padding-bottom: 30px;
+    transition: all 0.2s ease-in, color 0.2s ease-in;
+}
+
+.education-advantages-content-block h3 {
+    font-family: 'Manrope-SemiBold';
+    font-size: clamp(1.125rem, 0.989rem + 0.68vw, 1.5rem);
+    margin-bottom: 15px;
+    transition: all 0.2s ease-in;
+}
+
+.education-advantages-content-block p {
+    font-family: 'Manrope-Regular';
+    font-size: clamp(0.938rem, 0.869rem + 0.34vw, 1rem);
+    transition: all 0.2s ease-in;
+}
+
+/* hover */
+.education-advantages-content-block:hover {
+    border-color: #000;
+    transform: translateY(-5px);
+}
+
+.education-advantages-content-block:hover p {
+    color: var(--description);
+}
+
+.education-advantages-content-block:hover h3 {
+    color: #000;
+}

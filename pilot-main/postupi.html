@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Информация для поступления — ИПЭК</title>
+  <link rel="icon" type="image/x-icon" href="/img/header/logoheader.png">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+<script type="module" src="/comps/comps.js"></script>
+<script>
+   /* Загрузка блоков с API */
+  async function loadBlock(blockName, targetId) {
+    try {
+      const response = await fetch(
+        `https://www.pilot-ipek.ru/block/${encodeURIComponent(blockName)}`
+      );
+      if (!response.ok) throw new Error(`HTTP error: ${response.status}`);
+      const html = await response.text();
+      const target = document.getElementById(targetId);
+      if (!target) throw new Error(`Element #${targetId} not found`);
+      target.innerHTML = html;
+    } catch (err) {
+      console.error('loadBlock error:', err);
+    }
+  }
+
+  loadBlock('spec-table-ipek', 'spec-table-ipek');
+  loadBlock('spec-table-mozhga', 'spec-table-mozhga');
+  loadBlock('statement-info', 'statement-info');
+    document.addEventListener('DOMContentLoaded', function () {
+
+    /* Аккордеон */
+    document.querySelectorAll('.accordion__btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var targetId = this.getAttribute('data-target');
+        var body = document.getElementById(targetId);
+        var isOpen = this.classList.contains('is-open');
+
+        document.querySelectorAll('.accordion__btn').forEach(function (b) { b.classList.remove('is-open'); });
+        document.querySelectorAll('.accordion__body').forEach(function (b) { b.classList.remove('is-open'); });
+
+        if (!isOpen) {
+          this.classList.add('is-open');
+          body.classList.add('is-open');
+        }
+      });
+    });
+
+  });
+</script>
+
+<!-- ══ HEADER ══ -->
+<site-header></site-header>
+
+<!-- ══ PAGE HERO ══ -->
+<div class="page-hero">
+  <div class="container">
+    <div class="page-hero__inner">
+      <div class="page-hero__eyebrow">Приёмная кампания 2026–2027</div>
+      <h1>Информация для поступления</h1>
+      <p class="page-hero__sub">Всё необходимое для подачи заявления — специальности, документы, контакты приёмной комиссии</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ MAIN ══ -->
+<main>
+  <div class="container">
+
+    <!-- ── Верхний блок ── -->
+    <div class="top-grid">
+      <div class="column1">
+        <div class="official-banner">
+          <div>
+            <div class="official-banner__label">Нормативные документы</div>
+            <div class="official-banner__title">Официальная информация о правилах приёма</div>
+            <div class="official-banner__sub">Приказы, правила, порядок зачисления</div>
+          </div>
+          <a class="btn-white" href="https://www.pilot-ipek.ru/pk/info.html">Открыть документ →</a>
+        </div>
+      </div>
+
+      <div class="sidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-card__head">График работы</div>
+          <div class="sidebar-card__body">
+	    <span>Пн-Пт: 08:30 - 17:00</span>
+      <span>Обед: 12:00-12:30</span>
+	    <span style="color:var(--text-muted);font-size:14px">Сб-Вс: выходной</span>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card__head">Контакты</div>
+          <div class="sidebar-card__body">
+            <span>426004, г. Ижевск, ул. Ленина, 68</span>
+            <a href="tel:+73412685204">+7 (3412) 68-52-04</a>
+            <a href="tel:+79501584730">+7 (950) 158-47-30</a>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card__head">Обратная связь</div>
+          <div class="sidebar-card__body">
+            <a href="https://vk.com/write-12919216" target="_blank">Написать ВКонтакте →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Специальности ── -->
+    <h2 class="section-title">Специальности и профессии</h2>
+
+    <div class="spec-grid">
+      <div class="spec-block">
+        <div class="spec-block__head">Ижевск</div>
+        <div class="block__body-wrap">
+          <div class="block__body" id="spec-table-ipek">
+            Данные загружаются
+          </div>
+          <p class="scroll-hint">← прокрутите таблицу →</p>
+        </div>
+      </div>
+
+      <div class="spec-block">
+        <div class="spec-block__head">Можга (филиал)</div>
+        <div class="block__body-wrap">
+          <div class="block__body" id="spec-table-mozhga">
+            Данные загружаются
+          </div>
+          <p class="scroll-hint">← прокрутите таблицу →</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Сведения о заявлениях ── -->
+    <section>
+      <h2 class="section-title">Сведения о количестве поданных заявлений</h2>
+      <div class="apps-block">
+        <div class="apps-block__head">Актуальные данные о ходе приёма</div>
+        <div class="block__body-wrap">
+          <div class="block__body" id="statement-info">
+            Данные загружаются
+          </div>
+          <p class="scroll-hint">← прокрутите таблицу →</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ── -->
+    <section class="faq-section">
+      <h2 class="section-title">Часто задаваемые вопросы</h2>
+
+      <div class="accordion" id="faq">
+
+        <div class="accordion__item">
+          <button class="accordion__btn" type="button" data-target="faq-1">
+            Документы для подачи заявления
+            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion__body" id="faq-1">
+            <p>Для подачи заявления необходимо предоставить:</p>
+            <ul>
+              <li>Оригинал и копию паспорта (разворот с фото, разворот с пропиской)</li>
+              <li>Копию СНИЛС</li>
+              <li>Оригинал и копию аттестата (2 разворота приложения, 1 разворот аттестата)</li>
+              <li>Копию документа, подтверждающего право на зачисление в первоочередном порядке (дети участников СВО, дети участников боевых действий в другом государстве) + копия свидетельства о рождении</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__btn" type="button" data-target="faq-2">
+            Дополнительные документы при зачислении
+            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion__body" id="faq-2">
+            <p>После выхода приказа о зачислении дополнительно потребуются:</p>
+            <ul>
+              <li>Копия медицинского полиса с названием страховой компании</li>
+              <li>Копия характеристики</li>
+              <li>4 матовые фотографии 3×4</li>
+              <li>6 матовых фотографий 3×4 для специальности «Правоохранительная деятельность»</li>
+              <li>Копия паспорта родителя (законного представителя) — страницы 2–3, 4–5</li>
+              <li>Копия СНИЛС родителя (законного представителя)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__btn" type="button" data-target="faq-3">
+            Вступительные испытания
+            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion__body" id="faq-3">
+            <p>
+              При приёме на обучение по специальности 40.02.02 «Правоохранительная деятельность» проводится психологическое испытание в форме тестирования с помощью компьютера (диагностика профессионально важных качеств).
+            </p>
+            <br>
+            <a href="https://www.pilot-ipek.ru/pk/quests.html" target="_blank">Подробнее — в полном документе →</a>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__btn" type="button" data-target="faq-4">
+            Правила подачи апелляции
+            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion__body" id="faq-4">
+            <p>
+              1. По результатам вступительного испытания поступающий имеет право подать в апелляционную комиссию письменное заявление о нарушении установленного порядка проведения испытания и (или) несогласии с его результатами.<br><br>
+              2. Рассмотрение апелляции не является пересдачей вступительного испытания. Проверяется только правильность оценки результатов.<br><br>
+              3. Апелляция подаётся поступающим лично на следующий день после объявления оценки. Приёмная комиссия обеспечивает приём апелляций в течение всего рабочего дня.<br><br>
+              4. Рассмотрение апелляций проводится не позднее следующего дня после ознакомления с работами.<br><br>
+              5. Поступающий имеет право присутствовать при рассмотрении апелляции при наличии документа, удостоверяющего личность, и экзаменационного листа.<br><br>
+              6. С несовершеннолетним вправе присутствовать один из родителей или законных представителей.<br><br>
+              7. По итогам рассмотрения выносится решение апелляционной комиссии. <br><br>
+              8. При разногласиях проводится голосование — решение принимается большинством голосов. <br><br>
+              Оформленное протоколом решение апелляционной комиссии доводится до сведения поступающего (под роспись).
+            </p>
+          </div>
+        </div>
+    </section>
+
+  </div><!-- /container -->
+</main>
+
+<!-- ══ FOOTER ══ -->
+<site-footer></site-footer>
+
+<!-- ══ SCRIPTS ══ -->
+
+</body>
+</html>

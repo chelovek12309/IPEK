@@ -1,0 +1,70 @@
+:root {
+    --body-background: #121212;
+    --background: white;
+    --button-background: white;
+    --color-text: #333;
+    --hover: #f9f9f9;
+}
+
+:root {
+    --accent: #1F59FF;
+    --accent-dark: #1a4fd4;
+    --description: #505050;
+    --bg: #f8faff;
+    --surface: #ffffff;
+    --border: #e5e7eb;
+    --text: #1a1a2e;
+    --text-muted: #6b7280;
+    --green: #16a34a;
+    --green-bg: #f0fdf4;
+    --green-border: #86efac;
+}
+
+@media (prefers-color-scheme: dark) {
+:root   {
+    --body-background: #121212;
+    --background: #1E1E1E;
+    --button-background: #2D2D2D;
+    --color-text: #EAEAEA;
+    --hover: #3A3A3A;
+}
+}
+
+
+body.light {
+    --body-background: #121212;
+    --background: white;
+    --button-background: white;
+    --color-text: #333;
+    --hover: #f9f9f9;
+
+}
+body.dark {
+    --body-background: #121212;
+    --background: #1E1E1E;
+    --button-background: #2D2D2D;
+    --color-text: #EAEAEA;
+    --hover: #3A3A3A;
+}
+.container {
+    max-width: 1400px;
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-family: 'Manrope-Bold';
+    /* font-size: 28px; */
+    font-size: clamp(1.25rem, 1.068rem + 0.91vw, 1.75rem);
+    color: #000;
+}
+
+h3 {
+    font-family: 'Manrope-Semibold';
+    font-size: 20px;
+}
+
+
+
+

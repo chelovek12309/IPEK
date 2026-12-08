@@ -1,0 +1,44 @@
+.camp-cta-final {
+    background: linear-gradient(90deg, #f2f7ff, #e9f1ff);
+    border: 1px solid rgba(26, 115, 232, 0.25);
+    color: #0b1b3a;
+    transition: all 0.25s ease;
+    position: relative;
+}
+
+/* лёгкое выделение */
+.camp-cta-final:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(26, 115, 232, 0.12);
+    border-color: rgba(26, 115, 232, 0.4);
+}
+
+/* правая часть — якорь внимания */
+.camp-cta-action {
+    color: #1a73e8;
+    position: relative;
+    padding-right: 4px;
+}
+
+/* микро-стрелка “живая” */
+.camp-cta-action::after {
+    content: "";
+    display: inline-block;
+    margin-left: 6px;
+    transition: transform 0.2s ease;
+}
+
+.camp-cta-final:hover .camp-cta-action::after {
+    transform: translateX(4px);
+}
+
+/* мобилка — чтобы не ломалось */
+@media (max-width: 576px) {
+    .camp-cta-final {
+        padding: 14px;
+    }
+
+    .camp-cta-action {
+        align-self: flex-end;
+    }
+}

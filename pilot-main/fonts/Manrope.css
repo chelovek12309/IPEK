@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'Manrope-Regular';
+    src: url(./Manrope-Regular.woff2);
+}
+
+@font-face {
+    font-family: 'Manrope-SemiBold';
+    src: url(./Manrope-SemiBold.woff2);
+}
+
+@font-face {
+    font-family: 'Manrope-Medium';
+    src: url(./Manrope-Medium.woff2);
+}
+
+@font-face {
+    font-family: 'Manrope-Bold';
+    src: url(./Manrope-Bold.woff2);
+}

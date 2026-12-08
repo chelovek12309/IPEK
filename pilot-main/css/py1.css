@@ -1,0 +1,136 @@
+html, body {
+	overflow-x:hidden;
+	transition: background-color 0.3s ease;
+	}
+strong {
+		font-size: 20px;
+	}
+
+:root {
+    --body-background: #121212;
+    --background: white;
+    --button-background: white;
+    --color-text: #333;
+    --hover: #f9f9f9;
+}
+
+@media (prefers-color-scheme: dark) {
+:root   {
+    --body-background: #121212;
+    --background: #1E1E1E;
+    --button-background: #2D2D2D;
+    --color-text: #EAEAEA;
+    --hover: #3A3A3A;
+}
+}
+.light {
+    --body-background: #121212;
+    --background: white;
+    --button-background: white;
+    --color-text: #333;
+    --hover: #f9f9f9;
+
+}
+.dark {
+    --body-background: #121212;
+    --background: #1E1E1E;
+    --button-background: #2D2D2D;
+    --color-text: #EAEAEA;
+    --hover: #3A3A3A;
+}
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: var(--background);
+    border: 1px solid #ddd;
+    border-radius: 8px;    
+}
+
+.table-wrapper {
+    overflow-x:auto;
+    display: inline-block;
+}
+
+.table-wrapper table {
+    display: table;
+    width: max-content;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: var(--background);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 36px;
+}
+
+.table-wrapper tr {
+    display: table-row;
+}
+
+.table-wrapper th,td {
+    display: table-cell;
+}
+
+th, td {
+    padding: 8px 10px;
+    text-align: center;
+    border-right: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    color: var(--color-text);
+    white-space: nowrap;
+}
+
+th,td:hover {
+    background-color: var(--hover);
+}
+
+th {
+    background-color: #f5f5f5;
+    font-weight: 500;
+}
+
+tr:hover td {
+    background-color: var(--hover);
+}
+
+th:last-child,
+td:last-child {
+    border-right: none;
+}
+
+thead tr:first-child th:first-child {
+    border-top-left-radius: 7px;
+}
+
+thead tr:first-child th:last-child {
+    border-top-right-radius: 7px;
+}
+
+tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 7px;
+}
+
+tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 7px;
+}
+
+p {
+    text-align: center;
+	font-size: 1em;
+}
+
+body {
+	text-align: center;
+	background: var(--background);
+    color: var(--color-text);
+}
+
+h1 {
+	font-size: 1.6em;
+	border-bottom: 1px solid #ddd;
+	padding-bottom: 8px;
+	margin-bottom: 12px;
+}
+
+label {
+	font-size: 1.5em;
+}
