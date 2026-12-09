@@ -11,16 +11,19 @@
 
 
 <body>
+<canvas id="canvas"></canvas>
 <script type="module" src="/comps/comps.js"></script>
+<script src="/js/snowflake.js"></script>
 <!-- ══ HEADER ══ -->
 <site-header></site-header>
-<section class="college-slider-section bg-light">
+<div class="bg-blue-slider">
+<section class="college-slider-section">
     
     <div class="container">
         
         <div class="text-center mb-5">
-            <h2 class="college-slider-title">Специальности и профессии</h2>
-            <p class="college-slider-subtitle">
+            <h2 class="college-slider-title text-white">Специальности и профессии</h2>
+            <p class="college-slider-subtitle text-white">
                 Выберите направление которое откроет двери в вашу профессиональную карьеру
             </p>
         </div>
@@ -219,19 +222,21 @@
             </div>
         </div>
     </div>
+</div>
+</div>
 </section>
-
+<div class="bg-blue-education">
    <section class="py-5">
 
     <div class="container">
 
         <!-- HEADER -->
         <div class="text-center mx-auto mb-5" style="max-width: 600px;">
-            <h2 class="fw-semibold text-break">
+            <h2 class="fw-semibold text-break text-white">
                 Качественное практикоориентированное обучение
             </h2>
 
-            <p class="mt-3 text-muted education-text">
+            <p class="mt-3 text-muted education-text text-white-muted">
                 Наш колледж сочетает глубокую теоретическую подготовку с интенсивной
                 практической работой. Мы готовим специалистов, готовых к реальным профессиональным вызовам.
             </p>
@@ -257,21 +262,21 @@
                 <div class="d-flex flex-column gap-4 education-advantages-content">
 
                     <div class="education-advantages-content-block">
-                        <h3 class="h5 fw-semibold">Государственная аккредитация</h3>
+                        <h3 class="h5 fw-semibold"><span class="snowflake">❄ </span>Государственная аккредитация</h3>
                         <p class="mb-0">
                             Колледж имеет полную государственную аккредитацию, что гарантирует высокое качество образовательных программ
                         </p>
                     </div>
 
                     <div class="education-advantages-content-block">
-                        <h3 class="h5 fw-semibold">Отсрочка от армии</h3>
+                        <h3 class="h5 fw-semibold"><span class="snowflake">❄ </span>Отсрочка от армии</h3>
                         <p class="mb-0">
                             При поступлении на очное обучение предоставляется отсрочка от службы в армии, что является важным преимуществом для многих студентов
                         </p>
                     </div>
 
                     <div class="education-advantages-content-block">
-                        <h3 class="h5 fw-semibold">Партнерства</h3>
+                        <h3 class="h5 fw-semibold"><span class="snowflake">❄ </span>Партнерства</h3>
                         <p class="mb-0">
                             Колледж активно сотрудничает с ведущими промышленными предприятиями региона, обеспечивая студентам реальные возможности для трудоустройства
                         </p>
@@ -284,6 +289,8 @@
         </div>
     </div>
 </section>
- <site-footer></site-footer>
+
+ <site-footer>
+ </site-footer> 
 </body>
 </html>

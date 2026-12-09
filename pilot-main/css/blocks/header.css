@@ -5,7 +5,10 @@ site-header {
     position: sticky;
     top: 0;
     z-index: 1030;
+    
 }
+
+
 
 /* На широких мониторах контейнер шире стандартных 1320px.
    Действует на все .container страницы, чтобы шапка, контент и подвал
@@ -47,7 +50,7 @@ site-header {
 }
 
 .navbar-brand img {
-    height: 60px;
+    height: 70px;
     width: auto;
     max-width: none;
     object-fit: contain;
@@ -69,7 +72,7 @@ site-header {
     }
 
     .navbar-brand img {
-        height: 44px;
+        height: 60px;
         width: auto;
     }
 
@@ -84,23 +87,23 @@ site-header {
 }
 
 .navbar-brand h1 {
-    font-family: 'Manrope-Semibold', sans-serif;
+    font-family: 'Jost-Variable', sans-serif;
     font-weight: 400;
     color: #000;
 }
 
 .navbar-brand small {
-    font-family: 'Manrope-Regular', sans-serif;
+    font-family: 'Jost-Italic', sans-serif;
     color: var(--description);
 }
 
 .navbar-nav {
-    font-family: 'Manrope-Regular', sans-serif;
+    font-family: 'Jost-Variable', sans-serif;
     letter-spacing: 0.04em;
 }
 
 .navbar-nav .nav-link {
-    color: #000;
+    color: #000000;
     border-bottom: 2px solid transparent;
     transition: color 0.2s ease-in, border-color 0.2s ease-in;
 }
@@ -314,11 +317,11 @@ site-header {
     width: 10px !important;
     height: 10px !important;
     border-radius: 50%;
-    background-color: #9aa0a8 !important;
+    background-color: #ffffff !important;
 }
 
 .carousel-indicators .active {
-    background-color: #5f646d !important;
+    background-color: #F6CA31 !important;
 }
 
 @media (max-width: 768px) {

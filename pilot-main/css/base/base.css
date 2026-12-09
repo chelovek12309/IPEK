@@ -54,15 +54,25 @@ body.dark {
 }
 
 h2 {
-    font-family: 'Manrope-Bold';
+    font-family: 'Jost-Italic';
     /* font-size: 28px; */
     font-size: clamp(1.25rem, 1.068rem + 0.91vw, 1.75rem);
-    color: #000;
+    color: #ffffff;
 }
 
 h3 {
     font-family: 'Manrope-Semibold';
     font-size: 20px;
+    color: white;
+}
+.bg-blue-slider{
+    background: radial-gradient(79.12% 70.51% at 50.04% 78.18%, #194693 0%, #153D80 34.62%, #0A2F70 58.52%, #0C2A56 100%);
+}
+.bg-blue-education{
+   background: radial-gradient(79.12% 70.51% at 50.04% 21.82%,
+    #194693 0%, #153D80 34.62%, #0A2F70 58.52%, #0C2A56 100%);
+    margin-top: -2px;
+    
 }
 
 

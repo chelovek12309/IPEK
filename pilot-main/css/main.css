@@ -20,3 +20,19 @@
 
 /* Bootstrap */
 @import "./bootstrap.min.css";
+canvas{
+    z-index: 999999;
+    position: fixed;
+    pointer-events: none;
+    inset: inherit;
+}
+.carousel-control-prev-yellow{
+    background-image: url();
+    
+}
+.text-white{
+    color: white !important;
+}
+.text-white-muted{
+    color: rgb(197, 197, 197) !important;
+}

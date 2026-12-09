@@ -14,7 +14,7 @@ class SiteFooter extends HTMLElement {
                 <picture>
                     <source srcset="/img/footer/logofooter.avif" type="image/avif">
                     <source srcset="/img/footer/logofooter.webp" type="image/webp">
-                    <img src="/img/footer/logofooter.png" alt="logo" class="mb-3" style="max-width: 120px;">
+                    <img src="/img/footer/logofooter.png" alt="logo" class="mb-3" style="max-width: 80px;">
                 </picture>
 
                 <h1 class="h4">ИПЭК</h1>

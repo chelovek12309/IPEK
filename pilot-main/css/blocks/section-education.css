@@ -23,28 +23,33 @@
 }
 
 .education-advantages-content-block h3 {
-    font-family: 'Manrope-SemiBold';
+    font-family: 'Jost-Variable';
     font-size: clamp(1.125rem, 0.989rem + 0.68vw, 1.5rem);
     margin-bottom: 15px;
     transition: all 0.2s ease-in;
+    color: rgb(160, 160, 160);
 }
 
 .education-advantages-content-block p {
-    font-family: 'Manrope-Regular';
+    font-family: 'Jost-VarIABLE';
     font-size: clamp(0.938rem, 0.869rem + 0.34vw, 1rem);
     transition: all 0.2s ease-in;
+    color: #7d7d7d;
 }
 
 /* hover */
 .education-advantages-content-block:hover {
-    border-color: #000;
+    border-color: #ffffff;
     transform: translateY(-5px);
 }
 
 .education-advantages-content-block:hover p {
-    color: var(--description);
+    color: rgb(214, 214, 214);
 }
 
 .education-advantages-content-block:hover h3 {
-    color: #000;
+    color: #ffffff;
+}
+.snowflake{
+    color: rgb(150, 178, 225);
 }

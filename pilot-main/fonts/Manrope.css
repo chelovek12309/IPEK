@@ -17,3 +17,11 @@
     font-family: 'Manrope-Bold';
     src: url(./Manrope-Bold.woff2);
 }
+@font-face {
+    font-family: 'Jost-Italic';
+    src: url(./ttf/Jost-Italic-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: 'Jost-Variable';
+    src: url(./ttf/Jost-VariableFont_wght.ttf);
+}
