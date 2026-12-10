@@ -306,7 +306,8 @@ site-header {
 
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
-    filter: invert(45%);
+    background-image: url(/img/slider-arrow/prev_arrow.png);
+    /* filter: invert(45%); */
 }
 
 .carousel-indicators {

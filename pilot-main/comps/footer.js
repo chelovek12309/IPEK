@@ -17,9 +17,9 @@ class SiteFooter extends HTMLElement {
                     <img src="/img/footer/logofooter.png" alt="logo" class="mb-3" style="max-width: 80px;">
                 </picture>
 
-                <h1 class="h4">ИПЭК</h1>
+                <h1 class="h4" style="font-family: Jost-Italic">ИПЭК</h1>
 
-                <p class="text-secondary mb-0">
+                <p class="text-secondary mb-0" style="font-family: Jost-Variable">
                     Ижевский промышленно-экономический колледж — отличное образование для отличной жизни
                 </p>
             </div>
@@ -27,9 +27,9 @@ class SiteFooter extends HTMLElement {
             <!-- СТУДЕНТАМ -->
             <div class="col-12 col-md-4 text-center text-md-start">
 
-                <h2 class="h5 mb-3">Студентам</h2>
+                <h2 class="h5 mb-3" style="font-family: Jost-Italic">Студентам</h2>
 
-                <ul class="list-unstyled footer-links">
+                <ul class="list-unstyled footer-links" style="font-family: Jost-Variable">
                     <li class="mb-2"><a class="text-decoration-none" href="/schedule.html">Расписание</a></li>
                     <li class="mb-2"><a class="text-decoration-none" href="https://ek.udmr.ru/auth/login-page" target="_blank" rel="noopener">Электронный колледж</a></li>
                     <li class="mb-2"><a class="text-decoration-none" href="https://cloud.pilot-ipek.ru/s/7HDT8FZGBd7J5cs" target="_blank" rel="noopener">Дистанционное обучение</a></li>
@@ -42,9 +42,9 @@ class SiteFooter extends HTMLElement {
             <!-- КОНТАКТЫ -->
             <div class="col-12 col-md-4 text-center text-md-start">
 
-                <h2 class="h5 mb-3">Контакты</h2>
+                <h2 class="h5 mb-3" style="font-family: Jost-Italic">Контакты</h2>
 
-                <ul class="list-unstyled footer-links">
+                <ul class="list-unstyled footer-links" style="font-family: Jost-Variable">
                     <li class="mb-2 text-secondary">426004, г. Ижевск, ул. Ленина, 68</li>
                     <li class="mb-2">
                         <a class="text-decoration-none" href="tel:+73412685204">+7 (3412) 68-52-04</a>

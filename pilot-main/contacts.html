@@ -8,8 +8,11 @@
     <link rel="icon" type="image/x-icon" href="./img/header/logoheader.png">
 </head>
 <body>
-<script type="module" src="/comps/comps.js"></script>
 
+<script type="module" src="/comps/comps.js"></script>
+<script src="/js/snowflake.js" defer></script>
+<canvas id="canvas"></canvas>
+<div class="bg-blue-slider">
 <!-- ══ HEADER ══ -->
 <site-header></site-header>
 
@@ -23,7 +26,7 @@
 
             <div class="contacts-blocks">
 
-                <div class="contacts-block">
+                <div class="contacts-block" >
                     <picture>
                         <source srcset="/img/contacts/Address.webp" type="image/webp">
                         <source srcset="/img/contacts/Address.avif" type="image/avif">
@@ -85,6 +88,7 @@
     </section>
 
 <site-footer></site-footer>
+</div>
 <script src="./js/main.js"></script>
 </body>
 </html>
