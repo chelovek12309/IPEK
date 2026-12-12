@@ -53,3 +53,6 @@
 .snowflake{
     color: rgb(150, 178, 225);
 }
+.snowflake:hover{
+    color: rgb(171, 194, 233);
+}
